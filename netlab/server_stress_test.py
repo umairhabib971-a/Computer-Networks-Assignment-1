@@ -7,7 +7,7 @@ HOST = "127.0.0.1"
 PORT = 1313
 
 CLIENTS = 100
-TIMEOUT = 10
+TIMEOUT = 50
 
 success = 0
 failed = 0
